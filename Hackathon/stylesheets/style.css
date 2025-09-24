@@ -1,0 +1,457 @@
+*
+{
+    font-family: Arial;
+}
+
+body
+{
+    margin: 0px;
+    background-image: url(https://i2.wp.com/files.123freevectors.com/wp-content/original/154027-abstract-blue-and-white-background-design.jpg);
+    background-size: cover;
+}
+
+.links
+{
+    color: rgb(0, 0, 255) !important;
+    text-decoration: underline !important;
+    cursor: pointer;
+}
+
+
+/* NAVBAR */
+
+.navBar
+{
+    display: flex;
+    position: sticky;
+    top: 0;
+    height: 100px;
+    background-color: rgb(0, 140, 210);
+}
+
+.navBar nav 
+{
+    display: inline-flex;
+    width: 100%;
+    height: 100%;
+}
+
+.navBar nav ul
+{
+    display: inline-flex;
+    padding: 0px;
+    margin: 0px;
+    width: 440px;
+}
+
+.navBar nav ul li
+{
+    list-style: none;
+    line-height: 100px;
+}
+
+.navBar a
+{
+    text-decoration: none;
+    font-size: 30px;
+    font-family: "Trebuchet MS";
+    color: rgb(200, 200, 200);
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 15px;
+    padding: 15px;
+    margin-left: 10px;
+    transition: all .4s ease;
+}
+
+.navBar nav div
+{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: calc(100% - 460px);
+    transition: all .4s ease;
+}
+
+.navBar a:hover
+{
+    color: rgb(255, 255, 255);
+    background-color: rgb(77,196,255);
+    transition: all .4s ease;
+}
+
+#everyPage_currentPage
+{
+    color: rgb(255, 255, 255);
+    transition: all .4s ease;
+}
+
+#everyPage_currentPage:hover
+{
+    transition: all .4s ease;
+}
+
+
+/* FOOTER */
+
+footer
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: 25px;
+    font-size: 15px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(0, 50, 75);
+    color: rgb(255, 255, 255);
+}
+
+
+/* PATH AND COURSE SELECTPAGE */
+
+.indexPage-coursePage_selectPath
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 600px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.indexPage-coursePage_selectPath a
+{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.indexPage-coursePage_selectPath div
+{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    margin-bottom: 20px;
+    width: 580px;
+    height: auto;
+    transition: all .4s ease;
+}
+
+#indexPage-coursePage_selectPathLastDiv
+{
+    margin-top: 30px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid rgb(0, 0, 0);
+    width: 560px;
+}
+
+#indexPage-coursePage_selectPathLastDiv:hover
+{
+    width: 560px !important;
+}
+
+.indexPage-coursePage_selectPath h1
+{
+    margin-top: 0px;
+    padding: 10px;
+    padding-left: 20px;
+    background-color: rgb(0, 140, 210);
+    color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 140, 210);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.indexPage-coursePage_selectPath h1[class="indexPage-coursePage_explainWTD"]
+{
+    border-radius: 15px;
+    padding-right: 20px;
+}
+
+.indexPage-coursePage_selectPath div h3
+{
+    margin-top: 10px;
+    margin-bottom: 5px;
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+.indexPage-coursePage_selectPath ul
+{
+    width: 540px;
+}
+
+.indexPage-coursePage_selectPathNextHyperlink
+{
+    display: flex !important; 
+    justify-content: center !important;
+    width: auto !important;
+    color: transparent !important;
+    background-color: transparent !important;
+    border: 1px solid transparent !important;
+    border-radius: 1px !important;
+    font-size: 1px !important;
+    transition: all .4s ease !important;
+}
+
+.indexPage-coursePage_selectPathNextHyperlink a
+{
+    width: 540px;
+    color: transparent;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 1px;
+    font-size: 1px;
+    text-align: center;
+    transition: all .4s ease;
+}
+
+.coursePage_requestDateTimeBothDiv
+{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+    margin-right: 30px;
+    width: 520px !important;
+    transition: all .4s ease;
+}
+
+.coursePage_requestDateTimeFirstSingleDiv, .coursePage_requestDateTimeSecondSingleDiv, .coursePage_requestDates, .coursePage_requestTimes
+{
+    width: 200px !important;
+}
+
+.coursePage_requestDateTimeSecondSingleDiv
+{
+    padding-left: 60px;
+    border-radius: 1px !important;
+    border-left: 3px solid rgb(0, 0, 0);
+}
+
+.indexPage-coursePage_selectPath div:hover .indexPage-coursePage_selectPathNextHyperlink a
+{
+    padding: 10px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 140, 210);
+    border: 1px solid rgb(0, 140, 210);
+    border-radius: 15px;
+    font-size: 20px;
+    transition: all .4s ease;
+}
+
+
+/* CONTACTPAGE */
+
+.contactPage_form
+{
+    display: flex;
+    justify-content: center;
+    width: 500px;
+    height: auto;
+    padding: 50px;
+    padding-bottom: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: rgb(255, 255, 255);
+    border: 5px solid rgb(0, 140, 210);
+    border-radius: 15px;
+}
+
+.contactPage_form div input
+{
+    padding: 5px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    width: calc(100% - 13.2px);
+}
+
+.contactPage_formHalf
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.contactPage_formHalf div
+{
+    width: 47.5%;
+}
+
+.contactPage_form textarea
+{
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+.contactPage_formHalf input[type="submit"], .contactPage_formHalf input[type="button"]
+{
+    width: 100%;
+    height: auto;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 0, 0);
+    font-size: 17px;
+    cursor: pointer;
+    transition: all .6s ease;
+}
+
+.contactPage_formHalf input[name="contactPage_formSubmit"]:hover
+{
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 130, 0);
+    font-size: 20px;
+    transition: all .4s ease;
+}
+
+.contactPage_formHalf input[name="contactPage_formReset"]:hover
+{
+    color: rgb(255, 255, 255);
+    background-color: rgb(130, 0, 0);
+    font-size: 20px;
+    transition: all .4s ease;
+}
+
+.contactPage_formMessageSentText
+{
+    text-align: center;
+    font-size: 20px;
+    color: rgb(0, 125, 0);
+}
+
+
+/* ABOUTPAGE */
+
+.aboutPage_aboutConsidium
+{
+    width: 600px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    border: 5px solid rgb(0, 140, 210);
+    border-radius: 15px;
+    background-color: white;   
+}
+
+.aboutPage_aboutUs
+{
+    
+    width: 600px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 50px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    border: 5px solid rgb(0, 140, 210);
+    border-radius: 15px;
+    background-color: white;   
+}
+
+.aboutPage_aboutUs h1
+{
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.aboutPage_aboutUsDisplay
+{
+    display: flex;
+    justify-content: space-around;
+}
+
+.aboutPage_aboutUsDisplay p, .aboutPage_aboutUsDisplay h3
+{
+    margin: 0px;
+}
+
+.aboutPage_aboutUsDisplay div img
+{
+    width: calc(3024px / 10);
+    height: calc(4032px / 10);
+}
+
+
+/* LOGINPAGE */
+
+.loginPage
+{
+    width: 300px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 150px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+    border: 5px solid rgb(0, 140, 210);
+    border-radius: 15px;
+}
+
+.loginPage input
+{
+    width: 100%;
+}
+
+
+/* REGISTERPAGE */
+
+.registerPage
+{   
+    width: 600px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 50px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    border: 5px solid rgb(0, 140, 210);
+    border-radius: 15px;
+    background-color: white; 
+}
+
+.registerpage_inputs
+{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+
+/* SUBSIDYFORMPAGE */
+
+.subsidyFormPage_form
+{
+    width: 500px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 50px;
+    padding: 50px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    border: 5px solid rgb(0, 140, 210);
+    border-radius: 15px;
+    background-color: white; 
+}
+
